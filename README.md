@@ -64,9 +64,7 @@ Move a selected face, body, sketch, or construction geometry by a specified dist
 ## **OUTPUT**
 
 <img width="687" height="435" alt="image" src="https://github.com/user-attachments/assets/0074a9ed-2780-4303-a20d-5c7e8350ed61" />
-<img width="687" height="435" alt="image" src="https://github.com/user-attachments/assets/a5e19c46-a3a9-430f-b81c-127ab82eb9ca" />
-
-
+<img width="731" height="515" alt="image" src="https://github.com/user-attachments/assets/743cf8ce-50a2-42fb-80ab-fb9fbaff92f0" />
 
 ## **RESULT**
 
