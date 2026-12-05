@@ -1,5 +1,11 @@
 # **EX. NO. 6.1: DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE**
 
+Register Number : 26017238
+
+Name : Krishna Prasath P
+
+Department : Information Technology
+
 ## **AIM**
 
 To design the various parts of a mechanical component, assemble them using a bottom-up approach, and convert the assembly into orthographic views.
